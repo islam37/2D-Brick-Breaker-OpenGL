@@ -1,6 +1,6 @@
-# 2D Brick Breaker — OpenGL & Neon Cyber Arcade Edition
+# 2D Brick Breaker Game Using OpenGL
 
-[![Play Live Demo](https://img.shields.io/badge/%E2%96%B6%20PLAY%20LIVE%20DEMO-NEON%20BREAKER-38BDF8?style=for-the-badge&logo=githubpages&logoColor=white)](https://islam37.github.io/2D-Brick-Breaker-OpenGL/)
+[![Play Live Demo](https://img.shields.io/badge/%E2%96%B6%20PLAY%20LIVE%20DEMO-2D%20BRICK%20BREAKER-38BDF8?style=for-the-badge&logo=githubpages&logoColor=white)](https://islam37.github.io/2D-Brick-Breaker-OpenGL/)
 [![C++ OpenGL](https://img.shields.io/badge/Desktop-C%2B%2B%20%7C%20OpenGL%20%7C%20FreeGLUT-A78BFA?style=for-the-badge&logo=cplusplus&logoColor=white)](#5-how-to-build-and-run-desktop-c--opengl)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Web%20%7C%20Mobile-34D399?style=for-the-badge)](https://islam37.github.io/2D-Brick-Breaker-OpenGL/)
 
@@ -27,8 +27,8 @@ This repository contains **two complementary editions** of a 2D Brick Breaker ar
 
 1. **Desktop Native Edition (`src/` — C++, OpenGL, GLU, FreeGLUT):**  
    Built to demonstrate core 2D computer graphics algorithms and interactive real-time rendering for **CSE 402**, featuring Bresenham's circle algorithm, OpenGL primitives with alpha blending, 5-level multi-ball progression, armored multi-hit bricks, and aspect-ratio-preserving viewport reshaping.
-2. **Web & Mobile Cyber Arcade Edition (`docs/index.html` — HTML5 Canvas, CSS3, Vanilla JS, Web Audio API):**  
-   A zero-dependency browser & mobile arcade experience (**NEON BREAKER**) deployed on [GitHub Pages](https://islam37.github.io/2D-Brick-Breaker-OpenGL/), preserving the same core coordinate system, Circle-AABB physics, and Bresenham circle renderer while adding a responsive Neon Cyber UI, 5 brick types, 7 collectible power-ups, synthesized audio, themes, achievements, daily challenges, and a local leaderboard.
+2. **Web & Mobile Browser Edition (`docs/index.html` — HTML5 Canvas, CSS3, Vanilla JS, Web Audio API):**  
+   A zero-dependency browser & mobile playable edition deployed on [GitHub Pages](https://islam37.github.io/2D-Brick-Breaker-OpenGL/), preserving the same core coordinate system, Circle-AABB physics, and Bresenham circle renderer while adding a responsive desktop/mobile UI, 5 brick types, 7 collectible power-ups, synthesized audio, themes, achievements, daily challenges, and a local leaderboard.
 
 ---
 
@@ -43,7 +43,7 @@ This repository contains **two complementary editions** of a 2D Brick Breaker ar
   - Multi-ball scaling across levels (**1 ball** on Level 1 → **2 balls** on Level 2 → **3 balls** on Levels 3–5) plus a **12× combo streak Extra Ball** reward.
   - **Armored Bricks (2–3 HP)** with metallic inner frames, HP indicator pips, hit-flash feedback, and crack lines when damaged.
 
-### B. Neon Breaker Web & Mobile Arcade Edition ([Live Demo](https://islam37.github.io/2D-Brick-Breaker-OpenGL/))
+### B. Web & Mobile Browser Edition ([Live Demo](https://islam37.github.io/2D-Brick-Breaker-OpenGL/))
 - **Adaptive PC UI & Mobile UI:** Automatically detects desktop vs. touch/mobile devices (with manual `Auto / PC / Mobile` override in Settings). Mobile mode provides a dedicated **Touch Drag Pad** below the arena so your finger never blocks the paddle, plus holdable `◀ Left / Launch / Right ▶` controls.
 - **5 Distinct Brick Types:**
   - **Normal:** 1-hit neon bricks (`10 pts`).
@@ -90,7 +90,7 @@ This repository contains **two complementary editions** of a 2D Brick Breaker ar
 │   ├── Input.h         # [Islam Uddin] Keyboard, mouse/touch-drag & viewport coordinate mapping
 │   └── Physics.h       # [Yousuf Bin Nazib] Multi-ball motion, level layouts, collisions & scoring
 ├── docs/
-│   └── index.html      # Self-contained Web & Mobile Neon Cyber Arcade edition (GitHub Pages)
+│   └── index.html      # Self-contained Web & Mobile browser edition (GitHub Pages)
 ├── build.bat           # Windows batch script to compile bin\BrickBreaker.exe
 ├── run.bat             # Builds (if needed) and launches bin\BrickBreaker.exe
 ├── Makefile            # Make build configuration
